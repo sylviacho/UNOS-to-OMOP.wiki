@@ -15,11 +15,13 @@ Transplant Registry Forms
   * Liver
 * Transplant Recipient Registration (TRR)
   * Heart
+  * Lung
+  * Heart/Lung
   * Immunosuppression
-  * Pancreas
-  * Liver
-  * Kidney/Pancreas
   * Kidney
+  * Pancreas
+  * Kidney/Pancreas
+  * Liver
   * Intestine
 * Transplant Recipient Follow-up (TRF)
   * Thoracic
