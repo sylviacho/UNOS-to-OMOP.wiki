@@ -7,7 +7,7 @@ Transplant Registry Forms
 * Transplant Candidate Registration (TCR)
   * Heart
   * Heart/Lung 
-  * Kidney
+  * [Kidney](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/TCR_KI.csv)
   * Intestine
   * Liver
   * Kidney/Pancreas
