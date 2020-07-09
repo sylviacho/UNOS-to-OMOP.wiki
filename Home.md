@@ -6,11 +6,13 @@ This is a repository of mappings between concepts in the United Networks of Orga
 Transplant Registry Forms
 * Transplant Candidate Registration (TCR)
   * Heart
+  * Lung
   * Heart/Lung 
   * [Kidney](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/TCR_KI.csv)
+  * Pancreas
+  * Kidney/Pancreas  
   * Intestine
   * Liver
-  * Kidney/Pancreas
 * Transplant Recipient Registration (TRR)
   * Heart
   * Immunosuppression
