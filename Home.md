@@ -2,17 +2,19 @@ Welcome to the UNOS-to-OMOP wiki!
 
 This is a repository of mappings between concepts in the United Networks of Organ Sharing (UNOS) and Observational Medical Outcomes Partnership (OMOP) standard concepts. 
 
+This project is the first step towards enabling the augmention of the UNOS data with other data sources such as the EHR which would provide additional data to substantiate transplant outcomes analysis. The challenge of augmenting UNOS registry data with other data sources is in the different data structures and coding systems. A solution to this problem could be to transform the disparate data sources into a common data model (CDM) format which involves the process of standardizing the schema and terminology. We chose to standardize the UNOS coding schema to the OMOP standard concepts which is one of the widely accepted CDMs for national initiatives.
+
 # Table of Contents
 Transplant Registry Forms
 * Transplant Candidate Registration (TCR)
-  * Heart
-  * Lung
-  * Heart/Lung 
-  * [Kidney](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/TCR_KI.csv)
-  * Pancreas
-  * Kidney/Pancreas  
-  * Intestine
-  * Liver
+  * [Heart](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_HR.csv)
+  * [Lung](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_LU.csv)
+  * [Heart/Lung] (https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_HRLU.csv) 
+  * [Kidney](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_KI.csv)
+  * [Pancreas] (https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_PAN.csv)
+  * [Kidney/Pancreas] (https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_KIPAN.csv)  
+  * [Intestine] (https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_IN.csv)
+  * [Liver] (https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_LIV.csv)
 * Transplant Recipient Registration (TRR)
   * Heart
   * Lung
@@ -30,7 +32,7 @@ Transplant Registry Forms
   * Liver
   * Kidney/Pancreas
   * Immunosuppression
-* Deceased Donor Registration (CDR)
+* [Deceased Donor Registration (CDR)](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/CDR.csv)
 * Serial Data File (DCD)
 * Donor Histocompatibility (DHS)
 * Recipient Histocompatibility (RHS)
