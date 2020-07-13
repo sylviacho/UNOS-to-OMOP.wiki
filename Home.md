@@ -16,30 +16,31 @@ Transplant Registry Forms
   * [Intestine](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_IN.csv)
   * [Liver](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_LIV.csv)
 * Transplant Recipient Registration (TRR)
-  * Heart
-  * Lung
-  * Heart/Lung
-  * Immunosuppression
-  * Kidney
-  * Pancreas
-  * Kidney/Pancreas
-  * Liver
-  * Intestine
+  * [Heart](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRR_HR.csv)
+  * [Lung](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRR_LU.csv)
+  * [Heart/Lung](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRR_HRLU.csv)
+  * [Immunosuppression](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRR_Immuno.csv)
+  * [Kidney](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRR_KI.csv)
+  * [Pancreas](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRR_PAN.csv)
+  * [Kidney/Pancreas](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRR_KIPAN.csv)
+  * [Liver](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRR_LIV.csv)
+  * [Intestine](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRR_IN.csv)
 * Transplant Recipient Follow-up (TRF)
-  * Thoracic
-  * Kidney
-  * Pancreas
-  * Liver
-  * Kidney/Pancreas
-  * Immunosuppression
+  * [Thoracic](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRF_Thor.csv)
+  * [Kidney](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRF_KI.csv)
+  * [Pancreas](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRF_PAN.csv)
+  * [Liver](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRF_LI.csv)
+  * [Kidney/Pancreas](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRF_KIPAN.csv)
+  * [Immunosuppression](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TRF_Immuno.csv)
 * [Deceased Donor Registration (CDR)](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/CDR.csv)
-* Serial Data File (DCD)
-* Donor Histocompatibility (DHS)
-* Recipient Histocompatibility (RHS)
-* Liver Recipient Explant Pathology (LIEX)
-* Living Donor Registration (LDR)
-* Living Donor Follow-up (LDF)
-* Malignancy (MALa)
+* [Deceased Donor Registration For Tx Centers (CDRTX)](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/CDRTX.csv)
+* [Serial Data File (DCD)](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/DCD.csv)
+* [Donor Histocompatibility (DHS)](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/DHS.csv)
+* [Recipient Histocompatibility (RHS)](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/RHS.csv)
+* [Liver Recipient Explant Pathology (LIEX)](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/LIEX.csv)
+* [Living Donor Registration (LDR)](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/LDR.csv)
+* [Living Donor Follow-up (LDR_F)](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/LDR_F.csv)
+* [Malignancy (MALa)](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/MALa.csv)
 
 Lookup Tables
 * lkup_abnorm_broncho
