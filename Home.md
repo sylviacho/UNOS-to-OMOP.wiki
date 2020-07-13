@@ -9,12 +9,12 @@ Transplant Registry Forms
 * Transplant Candidate Registration (TCR)
   * [Heart](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_HR.csv)
   * [Lung](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_LU.csv)
-  * [Heart/Lung] (https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_HRLU.csv) 
+  * [Heart/Lung](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_HRLU.csv) 
   * [Kidney](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_KI.csv)
-  * [Pancreas] (https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_PAN.csv)
-  * [Kidney/Pancreas] (https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_KIPAN.csv)  
-  * [Intestine] (https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_IN.csv)
-  * [Liver] (https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_LIV.csv)
+  * [Pancreas](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_PAN.csv)
+  * [Kidney/Pancreas](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_KIPAN.csv)
+  * [Intestine](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_IN.csv)
+  * [Liver](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_LIV.csv)
 * Transplant Recipient Registration (TRR)
   * Heart
   * Lung
