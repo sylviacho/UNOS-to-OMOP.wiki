@@ -5,7 +5,7 @@ This is a repository of mappings between concepts in the United Networks of Orga
 This project is the first step towards enabling the augmention of the UNOS data with other data sources such as the EHR which would provide additional data to substantiate transplant outcomes analysis. The challenge of augmenting UNOS registry data with other data sources is in the different data structures and coding systems. A solution to this problem could be to transform the disparate data sources into a common data model (CDM) format which involves the process of standardizing the schema and terminology. We chose to standardize the UNOS coding schema to the OMOP standard concepts which is one of the widely accepted CDMs for national initiatives.
 
 # Table of Contents
-Transplant Registry Forms
+**Transplant Registry Forms**
 * Transplant Candidate Registration (TCR)
   * [Heart](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_HR.csv)
   * [Lung](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/TCR_LU.csv)
@@ -42,7 +42,7 @@ Transplant Registry Forms
 * [Living Donor Follow-up (LDR_F)](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/LDR_F.csv)
 * [Malignancy (MALa)](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/MALa.csv)
 
-Lookup Tables
+**Lookup Tables**
 * [lkup_abnorm_broncho](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_abnorm_broncho.csv)
 * [lkup_abo](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_abo.csv)
 * [lkup_academic_activity_level](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_academic_activity_level.csv)
@@ -61,38 +61,33 @@ Lookup Tables
 * [lkup_biop_myocar](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_biop_myocar.csv)
 * [lkup_biopsy_ty_ddr](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_biopsy_ty_ddr.csv)
 * [lkup_blocus](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_blocus.csv)
-* lkup_brain_tumor
-* lkup_bronc_oblit
-* lkup_card_surg_multi
-* lkup_cig_dur_abstinence
-* lkup_cig_pack_yrs
-* lkup_citizen_ddr
-* lkup_citizen_drr
-* lkup_citizen_ldr_tcr
-* lkup_cognitive_development
-* lkup_comp_ki_multi
-* lkup_comp_li_multi
-* lkup_cons_not_obt
-* lkup_cons_not_req
-* lkup_coronary_angio
-* lkup_crossmatch
-* Lkup_crossmatch_src_multi
-* lkup_ctry
-* lkup_cur_px_stat
-* lkup_cwhla
-* lkup_death_circum
-* lkup_death_circum_drr
-* lkup_death_mech
-* lkup_death_mech_drr
-* lkup_diab_treat_multi
-* lkup_diab_ty
-* lkup_dial_mntdial
-* lkup_dial_ty
-* lkup_discard_cd
-* lkup_disease_recurrence
-* lkup_don_cod
-* lkup_don_cod_drr
-* lkup_don_org_liv
+* [lkup_brain_tumor](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_brain_tumor.csv)
+* [lkup_bronc_oblit](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_bronc_oblit.csv)
+* [lkup_card_surg_multi](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_card_surg_multi.csv)
+* [lkup_cig_dur_abstinence](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_cig_dur_abstinence.csv)
+* [lkup_cig_pack_yrs](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_cig_pack_yrs.csv)
+* [lkup_cognitive_development](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_cognitive_development.csv)
+* [lkup_comp_ki_multi](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_comp_ki_multi.csv)
+* [lkup_comp_li_multi](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_comp_li_multi.csv)
+* [lkup_cons_not_obt](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_cons_not_obt.csv)
+* [lkup_cons_not_req](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_cons_not_req.csv)
+* [lkup_coronary_angio](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_coronary_angio.csv)
+* [lkup_crossmatch](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_crossmatch.csv)
+* [Lkup_crossmatch_src_multi](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/Lkup_crossmatch_src_multi.csv)
+* [lkup_cwhla](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_cwhla.csv)
+* [lkup_death_circum](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_death_circum.csv)
+* [lkup_death_circum_drr](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_death_mech_drr.csv)
+* [lkup_death_mech](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_death_mech.csv)
+* [lkup_death_mech_drr](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_death_mech_drr.csv)
+* [lkup_diab_treat_multi](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_diab_treat_multi.csv)
+* [lkup_diab_ty](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_diab_ty.csv)
+* [lkup_dial_mntdial](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_dial_mntdial.csv)
+* [lkup_dial_ty](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_dial_ty.csv)
+* [lkup_discard_cd](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_discard_cd.csv)
+* [lkup_disease_recurrence](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_disease_recurrence.csv)
+* [lkup_don_cod](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_don_cod.csv)
+* [lkup_don_cod_drr](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_don_cod_drr.csv)
+* [lkup_don_org_liv](https://github.com/sylviacho/UNOS-to-OMOP/blob/master/Mappings/Lookup/lkup_don_org_liv.csv)
 * lkup_donor_biopsy_extent
 * lkup_dpahla
 * lkup_dphla
